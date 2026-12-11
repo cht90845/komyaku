@@ -1,0 +1,26 @@
+{
+    "id":  "zuisho",
+    "version":  "0.5.2",
+    "platform":  "windows",
+    "arch":  "x64",
+    "package_type":  "zip",
+    "url":  "https://github.com/cht90845/zuisho/releases/download/v0.5.2/Zuisho-0.5.2-windows-x64.zip",
+    "sha256":  "00aab8af092614aece8a7aa0641ffdac94bcfab9b9ea587ac3fa2cc8eb437218",
+    "size":  324106763,
+    "min_os":  "10.0.19041",
+    "changelog":  "新功能：\n- 電腦版可以由 Komyaku（Zuisho 的啟動器，之後推出）安裝、更新與開啟；由 Komyaku 開啟時，更新交給 Komyaku，Zuisho 不另外檢查\n- 發布時多附一個免安裝 zip，給 Komyaku 使用\n改變：\n- App、電腦版、伺服器改從官網讀取更新資訊（同樣有發布金鑰簽章），GitHub Release 只放軟體本身",
+    "published_at":  "2026-12-11T16:43:03Z",
+    "display":  {
+                    "subtitle":  "自架的漫畫／小說書庫：電腦、手機、伺服器都能用",
+                    "description":  "把漫畫與小說收進自己的書庫，透過擴充來源搜尋、追蹤更新與下載章節。\n電腦版可以單機使用，也可以開放給同一個網路的手機連線；或是登入放在 NAS、另一台電腦上的 Zuisho 伺服器，共用同一個書庫。",
+                    "category":  "閱讀與書庫",
+                    "publisher":  "Zuisho",
+                    "license":  "免費軟體（使用條款見官網）",
+                    "accent":  "#7b5cd6",
+                    "website":  "https://cht90845.github.io/zuisho/",
+                    "other_platforms":  [
+                                            "Android",
+                                            "伺服器（Docker）"
+                                        ]
+                }
+}
