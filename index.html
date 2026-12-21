@@ -4,32 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Komyaku</title>
+<meta name="description" content="Komyaku：Windows 上的軟體啟動器，安裝、更新與開啟它提供的軟體。">
 <link rel="icon" href="komyaku.png">
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #171a21; color: #c7d5e0;
-         font-family: system-ui, "Microsoft JhengHei", sans-serif; }
-  main { max-width: 34rem; padding: 2rem; }
-  h1 { display: flex; align-items: center; gap: .75rem; color: #fff; margin: 0 0 .5rem; }
-  h1 img { width: 48px; height: 48px; border-radius: 10px; }
-  .sub { color: #8f98a0; margin: 0 0 2rem; }
-  a { color: #66c0f4; }
-  .card { display: block; padding: 1rem 1.25rem; border: 1px solid #2a3f5a; border-radius: 8px; background: #1b2838;
-          text-decoration: none; color: inherit; }
-  .card:hover { border-color: #66c0f4; }
-  .card b { color: #fff; }
-  .dl { display: inline-block; padding: .7rem 1.4rem; border-radius: 6px; background: #4c6b22; background: linear-gradient(90deg,#47bfff,#1a44c2); color: #fff; font-weight: 600; text-decoration: none; }
-  .small { font-size: .85rem; margin-bottom: 1.5rem; }
-  footer { margin-top: 2rem; font-size: .8rem; color: #8f98a0; }
+  :root { --bg: #171a21; --card: #1b2838; --line: #2a3f5a; --ink: #fff; --dim: #8f98a0; --text: #c7d5e0; --accent: #66c0f4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 system-ui, "Microsoft JhengHei UI", sans-serif; }
+  a { color: var(--accent); }
+  .top { display: flex; align-items: center; justify-content: space-between; max-width: 1040px; margin: 0 auto; padding: 1rem 1.25rem; }
+  .brand { display: flex; align-items: center; gap: .55rem; font-weight: 800; color: var(--ink); text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  nav a { color: var(--dim); text-decoration: none; margin-left: 1.1rem; }
+  nav a:hover { color: var(--accent); }
+  main { max-width: 1040px; margin: 0 auto; padding: 0 1.25rem; }
+  .hero { text-align: center; padding: 3.5rem 0 2.5rem; }
+  .hero img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { color: var(--ink); font-size: clamp(2rem, 5vw, 3.1rem); margin: .8rem 0 .2rem; }
+  .tagline { font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 700; color: var(--accent); margin: 0 0 .6rem; }
+  .lead { color: var(--dim); font-size: 1.1rem; margin: 0; }
+  .button { display: inline-block; padding: .6rem 1.3rem; border-radius: 8px; font-weight: 600; text-decoration: none; color: #fff;
+    background: linear-gradient(90deg, #47bfff, #1a44c2); }
+  .release { display: flex; align-items: center; gap: 1rem; max-width: 640px; margin: 0 auto 2.5rem; padding: 1.2rem 1.5rem;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+  .release .grow { flex: 1; }
+  .release h3 { color: var(--ink); margin: .1rem 0 .2rem; font-size: 1.4rem; }
+  .fine { font-size: .85rem; color: var(--dim); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+  .tiles article { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.3rem; }
+  .tiles h3 { color: var(--ink); margin: 0 0 .4rem; }
+  .tiles p { color: var(--dim); margin: 0 0 .6rem; }
+  footer { max-width: 1040px; margin: 3rem auto 0; padding: 1.5rem 1.25rem 3rem; border-top: 1px solid var(--line); text-align: center; }
 </style>
 </head>
 <body>
+<header class="top">
+  <a class="brand" href="./"><img src="komyaku.png" alt="">Komyaku</a>
+  <nav><a href="https://github.com/cht90845/komyaku/releases">所有版本</a><a href="https://cht90845.github.io/zuisho/">Zuisho</a></nav>
+</header>
 <main>
-  <h1><img src="komyaku.png" alt="">Komyaku</h1>
-  <p class="sub">Windows 上的軟體啟動器：安裝、更新與開啟它提供的軟體。</p>
-  <p><a class="dl" href="https://github.com/cht90845/komyaku/releases/download/v0.1.0/Komyaku-Setup-0.1.0.exe">下載 0.1.0（Windows）</a></p>
-  <p class="sub small">Windows 10／11 64 位元。安裝檔沒有程式碼簽章，若出現「Windows 已保護您的電腦」，按「其他資訊 → 仍要執行」。</p>
-  <a class="card" href="https://cht90845.github.io/zuisho/"><b>Zuisho 紫水晶</b><br>自架的漫畫／小說書庫 →</a>
-  <footer>各軟體的版本資訊都有發布金鑰的簽章。<a href="https://github.com/cht90845/komyaku">原始資料</a></footer>
+  <section class="hero">
+    <img src="komyaku.png" alt="">
+    <h1>Komyaku</h1>
+    <p class="tagline">Windows 上的軟體啟動器</p>
+    <p class="lead">安裝、更新與開啟它提供的軟體。</p>
+  </section>
+
+  <section class="release">
+    <div class="grow"><span class="fine">最新版本</span><h3>Komyaku 0.1.0</h3><span class="fine">Windows 10／11 64 位元</span></div>
+    <a class="button" href="https://github.com/cht90845/komyaku/releases/download/v0.1.0/Komyaku-Setup-0.1.0.exe">下載</a>
+  </section>
+
+  <section class="tiles">
+    <article><h3>自動更新</h3><p>開啟前先更新到最新版，也能回到上一版。</p></article>
+    <article><h3>檢查檔案</h3><p>找出壞掉的檔案，只重新下載那些。</p></article>
+    <article><h3>目前提供</h3><p>自己的漫畫、小說書庫。</p><a href="https://cht90845.github.io/zuisho/">Zuisho 紫水晶 →</a></article>
+  </section>
 </main>
+<footer class="fine">
+  安裝檔沒有程式碼簽章；若出現「Windows 已保護您的電腦」，按「其他資訊 → 仍要執行」。<br>
+  各軟體的版本資訊都有發布金鑰的簽章。<a href="https://github.com/cht90845/komyaku">原始資料</a>
+</footer>
 </body>
 </html>
