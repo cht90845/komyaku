@@ -1,0 +1,9 @@
+{
+  "products": [
+    {
+      "id": "zuisho",
+      "name": "Zuisho",
+      "min_version": "0.5.1"
+    }
+  ]
+}
