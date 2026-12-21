@@ -25,7 +25,7 @@
 * 一鍵安裝，開啟前自動更新。
 * 驗證檔案，只重新下載壞掉的部分。
 * 可回到上一版。
-* 目前提供：[Zuisho 紫水晶](https://cht90845.github.io/zuisho/)
+* 目前提供：[Zuisho](https://cht90845.github.io/zuisho/)
 
 ## 注意
 
