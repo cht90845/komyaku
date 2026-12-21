@@ -1,15 +1,34 @@
+<div align="center">
+
+<a href="https://cht90845.github.io/komyaku/">
+    <img src="./komyaku.png" alt="Komyaku" width="80"/>
+</a>
+
 # Komyaku
 
-Windows 上的軟體啟動器：安裝、更新與開啟它提供的軟體。目前提供：
+### Windows 上的軟體啟動器
+安裝、更新與開啟它提供的軟體。
 
-- [Zuisho 紫水晶](https://cht90845.github.io/zuisho/)
+[![Release](https://img.shields.io/github/v/release/cht90845/komyaku?label=%E6%9C%80%E6%96%B0%E7%89%88&labelColor=27303D&color=2a6db0)](https://github.com/cht90845/komyaku/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/cht90845/komyaku/total?label=%E4%B8%8B%E8%BC%89&labelColor=27303D&color=0D1117&logo=github&logoColor=FFFFFF)](https://github.com/cht90845/komyaku/releases)
 
-Komyaku 目前還在開發中，尚未公開下載。
+## 下載
 
-## 這個 repo
+[![Windows](https://img.shields.io/badge/Windows-0.1.0-0078d4?labelColor=27303D)](https://github.com/cht90845/komyaku/releases/download/v0.1.0/Komyaku-Setup-0.1.0.exe)
 
-這裡是 Komyaku 的官網（GitHub Pages）。`products/<軟體>/komyaku.json` 是各軟體最新版的版本資訊，Komyaku 從這裡讀。
-每份都有發布金鑰的簽章（同一處的 `komyaku.json.minisig`，minisign 格式），沒有簽章或簽章不對的一律不採用。
-軟體本身的檔案在各軟體自己的 GitHub Releases。
+*Windows 10／11（64 位元），不需要系統管理員權限*
 
-發布金鑰公鑰（minisign）：`RWSztfhCowaE/prDSkKpo5qO/rZ7BcuBdOnBzlL+Z1cSwJNQKOfs9ZlD`
+</div>
+
+## 功能
+
+* 一鍵安裝，開啟前自動更新。
+* 驗證檔案，只重新下載壞掉的部分。
+* 可回到上一版。
+* 目前提供：[Zuisho 紫水晶](https://cht90845.github.io/zuisho/)
+
+## 注意
+
+安裝檔沒有程式碼簽章，Windows 可能顯示「Windows 已保護您的電腦」，按「其他資訊 → 仍要執行」。
+
+<sub>`products/<軟體>/komyaku.json` 是各軟體的版本資訊，都有發布金鑰的 minisign 簽章，簽章不對的一律不採用。公鑰：`RWSztfhCowaE/prDSkKpo5qO/rZ7BcuBdOnBzlL+Z1cSwJNQKOfs9ZlD`</sub>

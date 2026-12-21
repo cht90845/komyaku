@@ -1,0 +1,12 @@
+{
+    "id":  "komyaku",
+    "version":  "0.1.0",
+    "platform":  "windows",
+    "arch":  "x64",
+    "package_type":  "nsis",
+    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.0/Komyaku-Setup-0.1.0.exe",
+    "sha256":  "3350b844e2a0e6639235a702683cdb39c0aba766bf162a4095859a663009525c",
+    "size":  3923923,
+    "changelog":  "- 第一個公開版本：安裝、更新、開啟 Zuisho\n- 解除安裝 Komyaku 時可選擇一起移除軟體（資料保留）\n- 預設資料庫改到 %LOCALAPPDATA%\\KomyakuLibrary",
+    "published_at":  "2026-12-21T12:28:24Z"
+}
