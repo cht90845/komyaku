@@ -1,12 +1,12 @@
 {
     "id":  "komyaku",
-    "version":  "0.1.0",
+    "version":  "0.1.1",
     "platform":  "windows",
     "arch":  "x64",
     "package_type":  "nsis",
-    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.0/Komyaku-Setup-0.1.0.exe",
-    "sha256":  "3350b844e2a0e6639235a702683cdb39c0aba766bf162a4095859a663009525c",
-    "size":  3923923,
-    "changelog":  "- 第一個公開版本：安裝、更新、開啟 Zuisho\n- 解除安裝 Komyaku 時可選擇一起移除軟體（資料保留）\n- 預設資料庫改到 %LOCALAPPDATA%\\KomyakuLibrary",
-    "published_at":  "2026-12-21T12:28:24Z"
+    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.1/Komyaku-Setup-0.1.1.exe",
+    "sha256":  "904d76ff4b5b8daa9ddb885312beadb7d8cfce5268a7ecd9c492661da8dab59c",
+    "size":  3941807,
+    "changelog":  "- 軟體清單改從 Komyaku 官網讀（有簽章），以後新增軟體不用更新 Komyaku\n- 軟體名稱跟著軟體自己的版本資訊\n- 「更新內容」可以看以前的版本\n- 視窗裡的文字可以選取複製",
+    "published_at":  "2026-12-21T12:59:46Z"
 }
