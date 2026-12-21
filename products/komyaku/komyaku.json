@@ -1,12 +1,12 @@
 {
     "id":  "komyaku",
-    "version":  "0.1.1",
+    "version":  "0.1.2",
     "platform":  "windows",
     "arch":  "x64",
     "package_type":  "nsis",
-    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.1/Komyaku-Setup-0.1.1.exe",
-    "sha256":  "904d76ff4b5b8daa9ddb885312beadb7d8cfce5268a7ecd9c492661da8dab59c",
-    "size":  3941807,
-    "changelog":  "- 軟體清單改從 Komyaku 官網讀（有簽章），以後新增軟體不用更新 Komyaku\n- 軟體名稱跟著軟體自己的版本資訊\n- 「更新內容」可以看以前的版本\n- 視窗裡的文字可以選取複製",
-    "published_at":  "2026-12-21T12:59:46Z"
+    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.2/Komyaku-Setup-0.1.2.exe",
+    "sha256":  "ad390e79bc810f288568770f4827a7b0776c5789eab2ccefeeccba0f8819da75",
+    "size":  4094256,
+    "changelog":  "- 「遊戲庫」改名「軟體庫」，換上 Komyaku 自己的配色，軟體有自己的圖示與橫幅\n- 軟體按右鍵或齒輪：開啟、建立捷徑、瀏覽檔案、開啟資料資料夾、立即備份、驗證檔案、內容\n- 檔案管理：看程式與資料的大小與位置、清除快取、搬移資料、備份與還原（可每天／每週／每月自動備份）\n- 下載頁：速度圖、已完成清單；設定：下載限速、只在某段時間自動更新、清除下載快取、搬移安裝資料夾\n- 自動更新可選「有新版就更新」或「只在開啟時更新」\n- Komyaku 自己會在沒有下載時自動更新\n- 第一次關閉視窗時會問要結束還是留在系統匣\n- 「資料庫」改稱「安裝資料夾」",
+    "published_at":  "2026-12-21T13:34:01Z"
 }
