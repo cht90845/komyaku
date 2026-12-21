@@ -26,6 +26,10 @@
       "changelog": "新功能：\n- 電腦版可以由 Komyaku（Zuisho 的啟動器，之後推出）安裝、更新與開啟；由 Komyaku 開啟時，更新交給 Komyaku，Zuisho 不另外檢查\n- 發布時多附一個免安裝 zip，給 Komyaku 使用\n改變：\n- App、電腦版、伺服器改從官網讀取更新資訊（同樣有發布金鑰簽章），GitHub Release 只放軟體本身"
     }
   ],
+  "cache": [
+    "window",
+    "logs"
+  ],
   "published_at": "2026-12-19T12:28:55Z",
   "legacy": {
     "uninstall_key": "{6ACED7C4-24B7-4FBE-8D84-45F7B034D701}_is1",
@@ -47,6 +51,9 @@
     "other_platforms": [
       "Android",
       "伺服器（Docker）"
-    ]
+    ],
+    "icon": "https://cht90845.github.io/komyaku/products/zuisho/art/icon.png",
+    "hero": "https://cht90845.github.io/komyaku/products/zuisho/art/hero.jpg",
+    "logo": "https://cht90845.github.io/komyaku/products/zuisho/art/logo.png"
   }
 }
