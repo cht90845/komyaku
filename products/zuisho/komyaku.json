@@ -45,7 +45,7 @@
     "description": "把漫畫與小說收進自己的書庫，透過擴充來源搜尋、追蹤更新與下載章節。\n電腦版可以單機使用，也可以開放給同一個網路的手機連線；或是登入放在 NAS、另一台電腦上的 Zuisho 伺服器，共用同一個書庫。",
     "category": "閱讀與書庫",
     "publisher": "Zuisho",
-    "license": "免費軟體（使用條款見官網）",
+    "license": "使用條款見官網",
     "accent": "#7b5cd6",
     "website": "https://cht90845.github.io/zuisho/",
     "other_platforms": [
