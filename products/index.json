@@ -4,6 +4,11 @@
       "id": "zuisho",
       "name": "Zuisho",
       "min_version": "0.5.1"
+    },
+    {
+      "id": "hotaru",
+      "name": "螢石 Hotaru",
+      "min_version": "0.1.0"
     }
   ]
 }

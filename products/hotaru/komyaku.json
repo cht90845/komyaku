@@ -1,0 +1,32 @@
+{
+    "id":  "hotaru",
+    "version":  "0.1.0",
+    "platform":  "windows",
+    "arch":  "x64",
+    "package_type":  "zip",
+    "url":  "https://github.com/cht90845/hotaru/releases/download/v0.1.0/Hotaru-0.1.0-windows-x64.zip",
+    "sha256":  "930489e8046f68147e16b96dab5b65a7c432ba79776c27eec060102ecaf8d736",
+    "size":  66894267,
+    "min_os":  "10.0.19041",
+    "changelog":  "第一版。\n- 月曆、週曆、便利貼、專注計時\n- 事項可以拖到別天，分類有自己的顏色，便利貼可以單獨換色\n- 週期性事項：每天、平日、每週、每月、每年，每一次可以各自打勾\n- 每個月的橫幅圖片或整頁背景，可以拖曳、縮放調整位置\n- 首頁小工具：今天、專注、圖片輪播，可以排序、調整寬度\n- 匯入 Google 日曆（.ics 或 .zip），或貼上私人網址訂閱（唯讀，每小時更新）\n- 資料只存在這台裝置，不需要帳號\n- 電腦版透過 Komyaku 安裝和更新；手機版會自己檢查新版",
+    "history":  [
+
+                ],
+    "published_at":  "2026-12-22T13:18:53Z",
+    "display":  {
+                    "name":  "螢石 Hotaru",
+                    "subtitle":  "月曆、週曆和便利貼，資料只存在自己的電腦和手機",
+                    "description":  "像紙本手帳的月曆與週曆：事項貼成便利貼，可以拖到別天、分類上色。\n每個月放自己的橫幅圖片或整頁背景，旁邊擺今天、專注計時和圖片輪播。\n可以匯入或訂閱 Google 日曆（唯讀）。不用帳號，資料不會上傳。",
+                    "category":  "行事曆與筆記",
+                    "publisher":  "Hotaru",
+                    "license":  "免費軟體（使用條款見官網）",
+                    "accent":  "#3fb58f",
+                    "website":  "https://cht90845.github.io/hotaru/",
+                    "other_platforms":  [
+                                            "Android"
+                                        ],
+                    "icon":  "https://cht90845.github.io/komyaku/products/hotaru/art/icon.png",
+                    "hero":  "https://cht90845.github.io/komyaku/products/hotaru/art/hero.jpg",
+                    "logo":  "https://cht90845.github.io/komyaku/products/hotaru/art/logo.png"
+                }
+}
