@@ -1,12 +1,12 @@
 {
     "id":  "komyaku",
-    "version":  "0.1.4",
+    "version":  "0.1.5",
     "platform":  "windows",
     "arch":  "x64",
     "package_type":  "nsis",
-    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.4/Komyaku-Setup-0.1.4.exe",
-    "sha256":  "b93b23f1ce11ef1b4474ed52c2b9f6ebc8ca388e0915d0773f512aba2da9cf38",
-    "size":  4122942,
-    "changelog":  "- 新首頁：左邊是軟體清單，右邊是大封面、開啟或安裝按鈕和最新消息\n- 右上角 🔔 通知：有新版、安裝完成、更新失敗、備份過期、新軟體上架，每一種都可以在通知設定裡關掉\n- 新軟體：螢石 Hotaru（月曆便利貼）\n- 修正軟體開著時偶爾判斷不到它已關閉的問題",
-    "published_at":  "2026-12-23T10:17:11Z"
+    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.5/Komyaku-Setup-0.1.5.exe",
+    "sha256":  "4e996b9da4c9da5dbd6fd628a3d712376782a5fa6837118ac84fc8303a99b75a",
+    "size":  4120278,
+    "changelog":  "- 軟體頁上方中間可以切換「首頁」和「詳細」，詳細裡有更新內容、檔案管理和設定\n- 有新版時按鈕只顯示「更新」，更新完才變回「開啟」\n- 拿掉左下角的「軟體庫」，軟體都在左邊清單",
+    "published_at":  "2026-12-23T10:49:06Z"
 }

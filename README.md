@@ -14,7 +14,7 @@
 
 ## 下載
 
-[![Windows](https://img.shields.io/badge/Windows-0.1.4-0078d4?labelColor=27303D)](https://github.com/cht90845/komyaku/releases/download/v0.1.4/Komyaku-Setup-0.1.4.exe)
+[![Windows](https://img.shields.io/badge/Windows-0.1.5-0078d4?labelColor=27303D)](https://github.com/cht90845/komyaku/releases/download/v0.1.5/Komyaku-Setup-0.1.5.exe)
 
 *Windows 10／11（64 位元），不需要系統管理員權限*
 
