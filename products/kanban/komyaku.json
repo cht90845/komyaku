@@ -12,13 +12,13 @@
     "history":  [
 
                 ],
-    "published_at":  "2026-12-25T13:04:41Z",
+    "published_at":  "2026-12-25T13:15:08Z",
     "display":  {
-                    "name":  "看板",
+                    "name":  "Kanban",
                     "subtitle":  "一個人用的任務看板，看得到自己做事的節奏",
                     "description":  "卡片在欄之間拖拉，每次移動都會記下來，所以除了看板，還能看時間軸、燃盡圖和累積流量圖。\n卡片可以分類型、套模板，每個看板還有自己的規劃書和問題清單。\n不用帳號，資料只存在這台電腦。裝了 Ollama 的話，可以用本機的 AI 助理整理卡片（不連雲端）。",
                     "category":  "工作與效率",
-                    "publisher":  "看板",
+                    "publisher":  "Kanban",
                     "license":  "使用條款見官網",
                     "accent":  "#3c6e8f",
                     "website":  "https://cht90845.github.io/kanban/",

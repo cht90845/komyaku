@@ -12,7 +12,7 @@
     },
     {
       "id": "kanban",
-      "name": "看板",
+      "name": "Kanban",
       "min_version": "0.1.0"
     }
   ]
