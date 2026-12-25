@@ -9,6 +9,11 @@
       "id": "hotaru",
       "name": "Hotaru",
       "min_version": "0.1.0"
+    },
+    {
+      "id": "kanban",
+      "name": "看板",
+      "min_version": "0.1.0"
     }
   ]
 }

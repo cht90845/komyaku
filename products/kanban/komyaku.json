@@ -1,0 +1,29 @@
+{
+    "id":  "kanban",
+    "version":  "0.1.0",
+    "platform":  "windows",
+    "arch":  "x64",
+    "package_type":  "zip",
+    "url":  "https://github.com/cht90845/kanban/releases/download/v0.1.0/Kanban-0.1.0-windows-x64.zip",
+    "sha256":  "9666886e9b182828d06bce4429089a99d90c58cf8318e77c8b0d9910821f2835",
+    "size":  82760820,
+    "min_os":  "10.0.19041",
+    "changelog":  "第一個公開版本。\n看板與各種圖：\n- 看板、清單、時間軸（含前後順序的箭頭與里程碑）、統計（燃盡圖、累積流量圖、週期時間）\n- 卡片拖到別欄、別的泳道；每次移動都會記下來，統計圖從這些紀錄算出\n- 進行中可以設上限，超過只提醒、不擋\n卡片：\n- 卡片類型與模板（任務、問題、規劃項目，可以自己加）、子任務清單、自訂欄位、標籤、到期日\n- 快速新增：在輸入框打 /類型、#標籤、日期\n- 垃圾桶與封存；復原、重做\n規劃書與問題：\n- 每個看板可以寫 Markdown 規劃書，保留每個版本；待辦可以轉成卡片，卡片完成會自動打勾\n- 問題類型有調查進度與嚴重度，可以找相似的舊問題\n其他：\n- 簡單模式與第一次使用的導覽\n- 本機 AI 助理（要自己裝 Ollama，不連雲端）：只提建議，勾選後才套用\n- 加密備份與還原、CSV／JSON 匯出\n- 不用帳號，資料只存在這台電腦",
+    "history":  [
+
+                ],
+    "published_at":  "2026-12-25T13:04:41Z",
+    "display":  {
+                    "name":  "看板",
+                    "subtitle":  "一個人用的任務看板，看得到自己做事的節奏",
+                    "description":  "卡片在欄之間拖拉，每次移動都會記下來，所以除了看板，還能看時間軸、燃盡圖和累積流量圖。\n卡片可以分類型、套模板，每個看板還有自己的規劃書和問題清單。\n不用帳號，資料只存在這台電腦。裝了 Ollama 的話，可以用本機的 AI 助理整理卡片（不連雲端）。",
+                    "category":  "工作與效率",
+                    "publisher":  "看板",
+                    "license":  "使用條款見官網",
+                    "accent":  "#3c6e8f",
+                    "website":  "https://cht90845.github.io/kanban/",
+                    "icon":  "https://cht90845.github.io/komyaku/products/kanban/art/icon.png",
+                    "hero":  "https://cht90845.github.io/komyaku/products/kanban/art/hero.jpg",
+                    "logo":  "https://cht90845.github.io/komyaku/products/kanban/art/logo.png"
+                }
+}
