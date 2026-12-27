@@ -1,0 +1,29 @@
+{
+    "id":  "pyrite",
+    "version":  "0.1.0",
+    "platform":  "windows",
+    "arch":  "x64",
+    "package_type":  "zip",
+    "url":  "https://github.com/cht90845/pyrite/releases/download/v0.1.0/Pyrite-0.1.0-windows-x64.zip",
+    "sha256":  "6edf53f345abba03fe920bea6d595cacaf02738e20c4f39b83e11d58e9109d42",
+    "size":  91791858,
+    "min_os":  "10.0.19041",
+    "changelog":  "第一個公開版本（電腦版）。\n記帳：\n- 支出、收入、轉帳、退款；兩層分類、品項、商店、範本\n- 每個分類的每月預算，可以從發薪日開始算一個月\n- 週期性記帳：房租、薪水、訂閱自動記下，或到時候再確認\n- 外幣帳戶與刷外幣；借錢給別人與還款\n信用卡：\n- 帳單日、繳款日、這期應繳、可用額度；臨時額度、幾張卡共用額度\n- 分期：每期自動進帳單，可以算利息、提前清償\n- 中途開始用也可以：填現在欠多少、已經在繳的分期，之後每期自動出現\n看得懂的圖：\n- 首頁儀表板、每月趨勢、累積支出、每日支出、錢的流向、淨資產\n其他：\n- 加密備份與還原、每週自動備份、Excel／CSV 匯入與 CSV 匯出\n- 不用帳號，帳只存在這台電腦",
+    "history":  [
+
+                ],
+    "published_at":  "2026-12-27T08:22:41Z",
+    "display":  {
+                    "name":  "Pyrite",
+                    "subtitle":  "一個人用的記帳，信用卡和分期都算得清楚",
+                    "description":  "記支出、收入和轉帳，看每個分類的預算還剩多少。\n信用卡有帳單日、這期應繳、額度和分期；中途才開始記帳，也能接上正在繳的分期。\n不用帳號，帳只存在這台電腦，可以做加密備份。",
+                    "category":  "財務",
+                    "publisher":  "Pyrite",
+                    "license":  "使用條款見官網",
+                    "accent":  "#826539",
+                    "website":  "https://cht90845.github.io/pyrite/",
+                    "icon":  "https://cht90845.github.io/komyaku/products/pyrite/art/icon.png",
+                    "hero":  "https://cht90845.github.io/komyaku/products/pyrite/art/hero.jpg",
+                    "logo":  "https://cht90845.github.io/komyaku/products/pyrite/art/logo.png"
+                }
+}
