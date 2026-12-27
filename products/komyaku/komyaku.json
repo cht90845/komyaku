@@ -1,12 +1,12 @@
 {
     "id":  "komyaku",
-    "version":  "0.1.5",
+    "version":  "0.1.6",
     "platform":  "windows",
     "arch":  "x64",
     "package_type":  "nsis",
-    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.5/Komyaku-Setup-0.1.5.exe",
-    "sha256":  "4e996b9da4c9da5dbd6fd628a3d712376782a5fa6837118ac84fc8303a99b75a",
-    "size":  4120278,
-    "changelog":  "- 軟體頁上方中間可以切換「首頁」和「詳細」，詳細裡有更新內容、檔案管理和設定\n- 有新版時按鈕只顯示「更新」，更新完才變回「開啟」\n- 拿掉左下角的「軟體庫」，軟體都在左邊清單",
-    "published_at":  "2026-12-23T10:49:06Z"
+    "url":  "https://github.com/cht90845/komyaku/releases/download/v0.1.6/Komyaku-Setup-0.1.6.exe",
+    "sha256":  "a31d5b031f28011857e9de5303f0538444c1da4b16098399db740d7d412be488",
+    "size":  4298955,
+    "changelog":  "- 新的設定視窗：一般、更新、下載與空間、備份、通知、關於\n- 安裝資料夾更乾淨：每個軟體一個資料夾，只留最新版，加上一個「備份」資料夾；舊的會自動整理\n- 備份可以用密碼加密，附救援碼，也能綁驗證 App；整個備份和每個軟體都有開關\n- 軟體開著時，按鈕變成「關閉」\n- 可以調介面大小、啟動頁面、按 X 時要做什麼\n- 看得到每個軟體占多少空間；可以存診斷報告\n- 拿掉「回到上一版」和下載頁的已完成清單",
+    "published_at":  "2026-12-27T16:07:50Z"
 }

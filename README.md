@@ -14,7 +14,7 @@
 
 ## 下載
 
-[![Windows](https://img.shields.io/badge/Windows-0.1.5-0078d4?labelColor=27303D)](https://github.com/cht90845/komyaku/releases/download/v0.1.5/Komyaku-Setup-0.1.5.exe)
+[![Windows](https://img.shields.io/badge/Windows-0.1.6-0078d4?labelColor=27303D)](https://github.com/cht90845/komyaku/releases/download/v0.1.6/Komyaku-Setup-0.1.6.exe)
 
 *Windows 10／11（64 位元），不需要系統管理員權限*
 
@@ -24,7 +24,7 @@
 
 * 一鍵安裝，開啟前自動更新。
 * 驗證檔案，只重新下載壞掉的部分。
-* 可回到上一版。
+* 備份軟體資料，可以用密碼加密。
 * 目前提供：[Zuisho](https://cht90845.github.io/zuisho/)
 
 ## 注意
